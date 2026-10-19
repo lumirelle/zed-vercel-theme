@@ -32,6 +32,5 @@ git push origin v0.0.x
 
 ## Acknowledgment
 
-Originally made by converting this [VSCode theme](https://github.com/gantoreno/vscode-vercel) made by [@gantoreno](https://github.com/gantoreno) using [Zed theme importer](https://zed.dev/blog/user-themes-now-in-preview), and tweaking a few colors.
-
-Then align with the [vercel.nvim](https://github.com/lumirelle/vercel.nvim) palette.
+- Originally made by converting this [VSCode theme](https://github.com/gantoreno/vscode-vercel) made by [@gantoreno](https://github.com/gantoreno) using [Zed theme importer](https://zed.dev/blog/user-themes-now-in-preview), and tweaking a few colors -- by [@NathanBrodin](https://github.com/NathanBrodin).
+- Align with the [vercel.nvim](https://github.com/lumirelle/vercel.nvim) palette -- by [@lumirelle](https://github.com/lumirelle).
