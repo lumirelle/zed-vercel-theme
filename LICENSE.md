@@ -1,5 +1,7 @@
 MIT License
 
+Copyright (c) 2024 Gabriel Moreno
+
 Copyright (c) 2024 Nathan Brodin
 
 Copyright (c) 2026-PRESENT Lumirelle <https://github.com/lumirelle>
