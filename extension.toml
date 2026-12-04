@@ -1,6 +1,6 @@
 id = "vercel-theme"
 name = "Vercel Theme"
-version = "1.0.1"
+version = "1.0.2"
 schema_version = 1
 authors = [
   "Nathan Brodin <nathan@brodin.dev>",
