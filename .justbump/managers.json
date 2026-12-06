@@ -1,0 +1,19 @@
+{
+  "version": 5,
+  "verify": "run `node -e \"JSON.parse(require('fs').readFileSync('themes/vercel-theme.json','utf8'));console.log('theme JSON ok')\"` and confirm the theme still loads in Zed",
+  "managers": [
+    {
+      "name": "mise",
+      "kind": "toolchain",
+      "detect": ["mise.toml", "mise.lock"],
+      "note": "project-scoped: --no-global (the current spelling of --local) keeps this off the machine-global config",
+      "commands": {
+        "check": "mise outdated --no-global --json",
+        "bump": {
+          "default": "mise upgrade --no-global",
+          "major": "mise upgrade --no-global --bump"
+        }
+      }
+    }
+  ]
+}
