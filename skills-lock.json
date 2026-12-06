@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "justbump": {
+      "commit": "5cba4041ab6ce83a3559c7e93e272724774a2ca6",
+      "computedHash": "743ea94a38220eed940f0f4ab061f14e92091bf39d60943637b350610d78a412",
+      "skillPath": "skills/maintaining/justbump/SKILL.md",
+      "source": "lumirelle/skills",
+      "sourceType": "github"
+    },
+    "mise": {
+      "commit": "5cba4041ab6ce83a3559c7e93e272724774a2ca6",
+      "computedHash": "b16282e31e0b508bd3755efb59672a7fdabf3083958346ddd34dc77c7e95232f",
+      "skillPath": "skills/toolchain/mise/SKILL.md",
+      "source": "lumirelle/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
